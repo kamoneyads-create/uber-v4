@@ -1,0 +1,5 @@
+{
+  "name": "Remix: uber v3 (BACKUP)",
+  "description": "A high-fidelity Uber Driver application clone with real-time map navigation, dynamic pricing, and trip management.",
+  "requestFramePermissions": []
+}
